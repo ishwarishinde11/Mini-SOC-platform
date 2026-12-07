@@ -1,0 +1,38 @@
+[
+    {
+        "alert_id": 1,
+        "timestamp": "2026-12-06 10:01:15",
+        "ip_address": "192.168.1.15",
+        "failed_attempts": 5,
+        "threat": "Possible Brute Force Attack",
+        "severity": "HIGH",
+        "status": "OPEN"
+    },
+    {
+        "alert_id": 2,
+        "timestamp": "2026-12-07 14:20:01",
+        "ip_address": "10.0.0.77",
+        "failed_attempts": 5,
+        "threat": "Possible Brute Force Attack",
+        "severity": "HIGH",
+        "status": "OPEN"
+    },
+    {
+        "alert_id": 3,
+        "timestamp": "2026-12-06 11:00:01",
+        "ip_address": "10.0.0.99",
+        "failed_attempts": 3,
+        "threat": "Suspicious Multi-Account Login Activity",
+        "severity": "MEDIUM",
+        "status": "OPEN"
+    },
+    {
+        "timestamp": "2026-12-07 14:30:40",
+        "ip_address": "10.0.0.88",
+        "failed_attempts": 5,
+        "threat": "Possible Brute Force Attack",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "alert_id": 4
+    }
+]
